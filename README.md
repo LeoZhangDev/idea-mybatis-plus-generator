@@ -1,6 +1,6 @@
 # IDEA MyBatis-Plus 逆向生成工具
 
-[下载 v1.0.0 安装包](https://github.com/zhangwuji24/idea-mybatis-plus-generator/releases/download/v1.0.0/IDEA-MyBatisPlus-Generator.zip)
+[下载 v1.0.0 安装包](https://github.com/LeoZhangDev/idea-mybatis-plus-generator/releases/download/v1.0.0/IDEA-MyBatisPlus-Generator.zip)
 
 ## 在另一台电脑上安装
 
@@ -75,4 +75,7 @@ Swagger 3 使用 OpenAPI 的 @Schema 标注实体和字段，优先取表注释�
 </dependency>
 ```
 
+## 开源许可
+
+本项目采用 [MIT 许可证](LICENSE)。
 
